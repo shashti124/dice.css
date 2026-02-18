@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="dice.png" alt="" id="dice" height="150px" />
+    <br> <br>
+    <button type="button" onclick="rollDice()">Roll The Dice</button>
+
+    <script>
+        const diceImg = document.getElementById("dice");
+        function rollDice() {
+            const min = 1;
+            const max = 7;
+
+            const randomNumber = Math.floor(Math.random() * (max - min +1)) + min;
+            switch (randomNumber) {
+                case 1: diceImg.src = "dice.png";
+                    console.log(randomNumber);
+                    break;
+                case 2: diceImg.src = "dice1.png";
+                    console.log(randomNumber);
+
+                    break;
+                case 3: diceImg.src = "dice 2.png";
+                    console.log(randomNumber);
+
+                    break;
+                case 4: diceImg.src = "dice 3.png";
+                    console.log(randomNumber);
+
+                    break;
+                case 5: diceImg.src = "dice 4.png";
+                    console.log(randomNumber);
+
+                    break;
+                case 6: diceImg.src = "dice 5.png";
+            }
+        }
+    </script>
+</body>
+
+</html>
